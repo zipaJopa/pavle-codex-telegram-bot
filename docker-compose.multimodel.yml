@@ -8,7 +8,7 @@ services:
 
     environment:
       # Telegram Bot
-      - TELEGRAM_TOKEN=8408316661:AAFUByKeL_QLQaV3_zUEB63BMY11tYPtsXE
+      - TELEGRAM_TOKEN=${TELEGRAM_TOKEN}
 
       # OpenAI Tier 3 API (10,000 RPM, $6000 credit)
       - OPENAI_API_KEY=${OPENAI_API_KEY}
@@ -17,7 +17,7 @@ services:
       - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
 
       # GLM-4.6 Free API (via z.ai)
-      - GLM_API_KEY=sk-EzGhIwMZDZTVMVMUF95e3bB2A5F74e0d93C48c05A4D8F1Ab
+      - GLM_API_KEY=${GLM_API_KEY}
 
       # DeepSeek Coder V3
       - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY:-}

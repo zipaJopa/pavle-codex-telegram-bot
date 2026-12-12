@@ -18,12 +18,12 @@ import httpx
 # Configuration
 # ========================================
 
-TELEGRAM_TOKEN = os.getenv('TELEGRAM_TOKEN', '8408316661:AAFUByKeL_QLQaV3_zUEB63BMY11tYPtsXE')
+TELEGRAM_TOKEN = os.getenv('TELEGRAM_TOKEN')
 
 # Model API Keys
 OPENAI_API_KEY = os.getenv('OPENAI_API_KEY', '')  # Your Tier 3 API key
 ANTHROPIC_API_KEY = os.getenv('ANTHROPIC_API_KEY', '')
-GLM_API_KEY = os.getenv('GLM_API_KEY', 'sk-EzGhIwMZDZTVMVMUF95e3bB2A5F74e0d93C48c05A4D8F1Ab')
+GLM_API_KEY = os.getenv('GLM_API_KEY')
 DEEPSEEK_API_KEY = os.getenv('DEEPSEEK_API_KEY', '')
 
 # Session storage
